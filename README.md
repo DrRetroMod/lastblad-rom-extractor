@@ -1,5 +1,8 @@
 # lastblad-rom-extractor
 
+> [!IMPORTANT]
+> **This repository is archived.** For the Dotemu release of The Last Blade, use [Neo Geo ROM Extractor](https://github.com/DrRetroMod/neogeo-rom-extractor/tree/main). The original script and instructions remain here for reference.
+
 lastblad-rom-extractor is a Python script to extract MAME compatible rom archives from the Dotemu releases of The Last Blade.
 
 (For transparency LLM's have been used in the making of these scripts, but they do exactly as they claim, and they get the job done, I am not a veteran in coding, I am just a guy wanting to extract ROMs)
